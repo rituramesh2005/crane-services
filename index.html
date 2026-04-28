@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hindustan Crane Services</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- smooth scroll -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+<!-- TOP HEADER -->
+<div class="top-header">
+  <h1>HINDUSTAN CRANE SERVICES</h1>
+  <p>(Trusted Crane Rental Company)</p>
+  <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" class="flag">
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="#">Home</a>
+  <a href="#about">About Us</a>
+  <a href="#industries">Industries We Cater</a>
+  <a href="#equipment">Equipments</a>
+ <a href="safety.html">Safety & Quality</a>
+  <a href="#contact">Contact Us</a>
+</nav>
+
+<!-- HERO SLIDER -->
+<section class="hero">
+
+  <img src="crane3.jpg" class="slide active">
+  <img src="g4.jpg" class="slide">
+ 
+  <div class="hero-text">
+    <h1>CRANE, FORK-LIFT & MAN-LIFT RENTALS</h1>
+    <p>Quality And Service Without Compromising On Safety Standards</p>
+  </div>
+
+  <div class="prev" onclick="changeSlide(-1)">❮</div>
+  <div class="next" onclick="changeSlide(1)">❯</div>
+
+</section>
+
+<!-- 🌍 INDUSTRIES WE CATER -->
+<section id="industries" class="section industries">
+
+  <h2>Industries We Cater</h2>
+
+  <div class="industry-slider">
+
+    <div class="industry-card active">
+      <img src="metro.jpg">
+      <div class="industry-text">Metro Projects</div>
+    </div>
+
+    <div class="industry-card">
+      <img src="railway.jpg">
+      <div class="industry-text">Railways</div>
+    </div>
+
+    <div class="industry-card">
+      <img src="refinary.jpg">
+      <div class="industry-text">Refinery Plants</div>
+    </div>
+
+    <div class="industry-card">
+      <img src="tower.jpg">
+      <div class="industry-text">Tower Crane Erection & Dismantling</div>
+    </div>
+
+    <div class="industry-card">
+      <img src="machinery.jpg">
+      <div class="industry-text">Machinery Works</div>
+    </div>
+
+    <div class="industry-card">
+      <img src="windmill.jpg">
+      <div class="industry-text">Windmills</div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- 🏗️ EQUIPMENTS SECTION -->
+<section id="equipment" class="section">
+
+  <h2 class="section-title">EQUIPMENTS</h2>
+
+  <div class="circle-section">
+
+   <a href="forklift.html" class="card-link">
+  <div class="circle-card">
+    <div class="circle-img">
+      <img src="fork1.jpg">
+    </div>
+    <p>Forklift</p>
+  </div>
+</a>
+
+    <a href="telescopic.html" class="card-link">
+      <div class="circle-card">
+        <div class="circle-img">
+          <img src="crane1.jpg">
+        </div>
+        <p>Telescopic Cranes</p>
+      </div>
+    </a>
+
+  <a href="manlift.html" class="card-link">
+  <div class="circle-card">
+    <div class="circle-img">
+      <img src="man.jpg">
+    </div>
+    <p>Man Lift</p>
+  </div>
+</a>
+
+  </div>
+
+</section>
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="section">
+
+  <h2>Gallery</h2>
+
+  <div class="horizontal-gallery">
+
+    <img src="g1.jpg" alt="crane image 1">
+    <img src="g2.jpg" alt="crane image 2">
+    <img src="g3.jpg" alt="crane image 3">
+    <img src="g4.jpg" alt="crane image 4">
+    <img src="g5.jpg" alt="crane image 5">
+    <img src="g6.jpg" alt="crane image 6">
+
+  </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>
+    Hindustan Crane Services has been providing trustworthy crane rental services for over 32 years.
+    Founded by Mr. Goutham Kumar, we are known for safety, reliability, and quality service.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section dark">
+  <h2>Contact Us</h2>
+  <p>📍 No 3/1, Near 1st Stage Signal & Above Vidya Kendra School, Sri Muneshwara Industrial Estate, Ward No 38, Tumkur Road, Peenya, Bangalore-560058, Karnataka</p>
+  <p>📞 9343388779 | 6363438074</p>
+</section>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(i) {
+  slides.forEach(s => s.classList.remove("active"));
+  index = (i + slides.length) % slides.length;
+  slides[index].classList.add("active");
+}
+
+function changeSlide(n) {
+  showSlide(index + n);
+}
+
+setInterval(() => {
+  showSlide(index + 1);
+}, 4000);
+
+/* INDUSTRY SLIDER */
+let industryIndex = 0;
+const industrySlides = document.querySelectorAll(".industry-card");
+
+function showIndustry(i) {
+  industrySlides.forEach(s => s.classList.remove("active"));
+  industrySlides[i].classList.add("active");
+}
+
+function nextIndustry() {
+  industryIndex = (industryIndex + 1) % industrySlides.length;
+  showIndustry(industryIndex);
+}
+
+showIndustry(0);
+setInterval(nextIndustry, 3500);
+</script>
+
+</body>
+</html>
+<a href="https://wa.me/919845819796?text=Hi%20I%20need%20crane%20rental%20details"
+   target="_blank"
+   class="whatsapp-btn">
+   💬 Chat on WhatsApp
+</a>
